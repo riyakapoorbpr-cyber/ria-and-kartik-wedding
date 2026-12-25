@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8f1e8" />
+    <title>Ria & Kartik | Wedding</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <main>
+      <section class="hero" aria-labelledby="couple-name">
+        <div class="orb orb-one" aria-hidden="true"></div>
+        <div class="orb orb-two" aria-hidden="true"></div>
+        <nav class="nav" aria-label="Main navigation">
+          <span class="monogram">R <i>&</i> K</span>
+          <a class="nav-link" href="#details">Wedding details</a>
+        </nav>
+
+        <div class="hero-content">
+          <p class="eyebrow">we're getting married</p>
+          <h1 id="couple-name">Ria <span>&</span> Kartik</h1>
+          <p class="intro">Together is a beautiful place to be.</p>
+          <a class="primary-button" href="#details">
+            Save the date
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+
+        <div class="seal" aria-label="A day of love">
+          <span>A</span>
+          <b>DAY OF</b>
+          <strong>LOVE</strong>
+        </div>
+      </section>
+
+      <section class="details" id="details">
+        <div class="section-heading">
+          <p class="eyebrow">the celebration</p>
+          <h2>Join us as we begin<br />our forever.</h2>
+        </div>
+
+        <div class="detail-grid">
+          <article>
+            <span class="detail-number">01</span>
+            <h3>When</h3>
+            <p>Date to be announced</p>
+          </article>
+          <article>
+            <span class="detail-number">02</span>
+            <h3>Where</h3>
+            <p>Venue to be announced</p>
+          </article>
+          <article>
+            <span class="detail-number">03</span>
+            <h3>Dress</h3>
+            <p>Festive & joyful</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="quote">
+        <p>“Whatever our souls are made of,<br />his and mine are the same.”</p>
+        <span>— Emily Brontë</span>
+      </section>
+
+      <section class="closing">
+        <p class="eyebrow">with love</p>
+        <h2>Ria & Kartik</h2>
+        <button class="wish-button" id="wishButton" type="button">Send a little love <span aria-hidden="true">♡</span></button>
+      </section>
+    </main>
+
+    <div class="wish-toast" id="wishToast" role="status" aria-live="polite">
+      With love, always ♡
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
